@@ -1,0 +1,12 @@
+[plugin]
+name = "image_extract"
+version = "0.1.0"
+description = "Image extraction and processing from messages"
+authors = ["Vollate"]
+license = "MIT"
+
+[dependencies]
+required_plugins = []
+
+[build]
+vcpkg_deps = []
